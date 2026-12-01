@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/k1k4k/jellyfin-background-play/main/icon.png",
     "versions": [
       {
+        "version": "0.1.2.0",
+        "changelog": "- On a phone (including as a remote control): the Stop button is back, for videos and music (Jellyfin hides it on mobile). In the bottom bar it sits next to pause; on the \"Now playing\" screen the big pause button becomes a centered pause | stop button.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/k1k4k/jellyfin-background-play/releases/download/v0.1.2/jellyfin-background-play_0.1.2.0_jf10.zip",
+        "checksum": "416c982e8d93939f8789ae8e0ce307f3",
+        "timestamp": "2026-12-01T23:18:15Z"
+      },
+      {
         "version": "0.1.1.0",
         "changelog": "- Fixed: after visiting the dashboard (or the metadata manager and other admin pages), going back from the player stopped the video again, and the Stop button and close cross were missing from the player.",
         "targetAbi": "10.11.0.0",
